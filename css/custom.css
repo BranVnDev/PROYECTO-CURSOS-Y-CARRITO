@@ -1,0 +1,481 @@
+html {
+    font-size: 62.5%;
+}
+body {
+    background-color: #000000ff
+}
+h1 {
+    text-align: center;
+}
+h2 {
+    font-size: 3rem;
+}
+h4 {
+    font-size: 16px;
+    font-weight: 700;
+}
+header {
+    padding: 20px 0 0 0;
+    background: rgb(0, 0, 0);
+    text-align: center;
+}
+@media (min-width: 750px) {
+    header {
+        text-align: left;
+    }
+}
+
+/* Logo styling */
+#logo {
+    max-width: 120px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    transition: all 0.3s ease;
+}
+@media (max-width: 480px) {
+    #logo {
+        max-width: 100px;
+    }
+}
+@media (min-width: 750px) {
+    #logo {
+        margin: 0;
+        max-width: 140px;
+    }
+}
+
+.borrar-curso {
+    background-color: red;
+    border-radius: 50%;
+    padding: 5px 10px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+ul {
+    list-style: none;
+}
+#hero {
+    background-image:url(../img/hero.jpg);
+    height: 350px;
+    background-size: cover;
+}
+#encabezado {
+    margin: 30px 0;
+}
+.submenu {
+    position: relative;
+}
+
+
+
+.submenu #carrito{
+    display: none;
+}
+/* Mostrar carrito sólo cuando .submenu tiene la clase .open (click) */
+.submenu.open #carrito{
+    display: block;
+    position: absolute;
+    right:0;
+    top:100%;
+    z-index: 1;
+    background-color: white;
+    padding: 20px;
+    min-height: 400px;
+    min-width: 300px;
+}
+
+.carrito-botones {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.carrito-botones .button {
+    flex: 1;
+}
+
+#pagar-carrito {
+    background-color: #06dc17;
+    color: white;
+}
+
+#pagar-carrito:hover {
+    background-color: #05b614;
+}
+
+.mensaje-pago {
+    background-color: #06dc17;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+    margin-top: 10px;
+    display: none;
+}
+.vacio {
+    padding: 10px;
+    background-color: crimson;
+    text-align: center;
+    border-radius: 10px;
+    color: white;
+}
+
+.mensaje-compra {
+    padding: 15px;
+    background-color: #06dc17;
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+    margin: 10px 0;
+    font-size: 1.6rem;
+    display: none;
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.contenido-hero {
+    margin-top: 80px;
+    color: white;
+}
+.contenido-hero form {
+    position: relative;
+    margin-bottom: 0;
+}
+.contenido-hero form #buscador {
+    height: 50px;
+    margin-bottom: 0;
+}
+.contenido-hero form .submit-buscador {
+    position: absolute;
+    right:0;
+    top:0;
+    height: 100%;
+    padding: 0;
+    display: block;
+    text-indent: -9999px;
+    width: 50px;
+    background-image: url(../img/lupa.png);
+    background-position: right center;
+    background-repeat: no-repeat;
+    border:none;
+}
+
+
+.barra {
+    padding: 20px 0;
+    background: #06dc17; /* Old browsers */
+    background: -moz-linear-gradient(left, #06dc17 0%, #06dc17 100%); /* FF3.6-15 */
+    background: -webkit-linear-gradient(left, #06dc17 0%,#06dc17 100%); /* Chrome10-25,Safari5.1-6 */
+    background: linear-gradient(to right, #0000 0%,#06dc17 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#06dc17', endColorstr='#06dc17',GradientType=1 ); /* IE6-9 */
+}
+
+.barra p {
+    margin:0;
+    color: white;
+}
+.icono {
+    background-repeat: no-repeat;
+    background-position: left center;
+    padding-left: 60px;
+    background-size: 30px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+@media (min-width: 750px) {
+    .icono {
+        margin-bottom:0;
+    }
+}
+.icono1 {
+    background-image: url(../img/icono1.png);
+}
+.icono2 {
+    background-image: url(../img/icono2.png);
+}
+.icono3 {
+    background-image: url(../img/icono3.png);
+}
+
+#lista-cursos .row {
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card {
+    text-align: center;
+    border: 1px solid #e1e1e1;
+    background: white;
+    margin-bottom: 20px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.info-card {
+    padding: 15px 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.info-card p, 
+.card h4 {
+    margin-bottom: 8px;
+}
+
+.card h4 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+    margin-top: 10px;
+}
+
+.info-card .precio {
+    text-decoration: line-through;
+    font-size: 1.8rem;
+    color: #666;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+.info-card .precio span {
+    font-weight: 700;
+    font-size: 2.2rem;
+    color: #06dc17;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+/* Estilos para las alertas */
+.alerta {
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    z-index: 1000;
+    animation: slideIn 0.3s ease-out;
+}
+
+.alerta-success {
+    background-color: #06dc17;
+}
+
+.alerta-error {
+    background-color: #dc3545;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Estilos para el contador del carrito */
+#contador-carrito {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: #06dc17;
+    color: white;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 50%;
+    display: none;
+}
+
+/* Mejorar estilos de la tabla del carrito */
+#lista-carrito th,
+#lista-carrito td {
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+#lista-carrito img {
+    width: 80px;
+    height: auto;
+    border-radius: 4px;
+}
+
+/* Estilo para el total del carrito */
+#lista-carrito tr:last-child {
+    font-weight: bold;
+    background-color: #f8f9fa;
+}
+
+#lista-carrito tr:last-child td {
+    color: #06dc17;
+    font-size: 1.2em;
+}
+
+/* Estilos para los controles de cantidad */
+.cantidad-controles {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.cambiar-cantidad {
+    background-color: #06dc17;
+    color: white;
+    border: none;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.cambiar-cantidad:hover {
+    background-color: #000;
+}
+
+#lista-carrito .text-center {
+    text-align: center;
+    padding: 15px;
+    color: #666;
+}
+
+#lista-carrito .text-right {
+    text-align: right;
+}
+
+/* Animación para el carrito */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+.agregar-carrito {
+    margin: 15px auto 10px auto;
+    padding: 12px 20px;
+    background-color: #06dc17;
+    border-color: #06dc17;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 1.4rem;
+    transition: all 0.3s ease;
+    display: block;
+    width: 80%;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.agregar-carrito:hover {
+    background-color: #000000;
+    transform: translateY(-1px);
+    border-color: #000000;
+}
+
+@media (min-width: 550px) {
+    .card {
+        text-align: left;
+    }
+    
+    .info-card {
+        padding: 20px;
+    }
+}
+
+/* Reducir tamaño de la imagen de estrellas dentro de la tarjeta (no afecta la imagen principal) */
+.info-card img {
+    width: 80px; /* tamaño reducido para las estrellas */
+    height: auto;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+
+.footer {
+    margin-top: 40px;
+    border-top:1px solid #f7f7f7;;
+    padding-top: 40px;   
+}
+.footer .menu a{
+    display: block;
+}
+
+/* Estilos para el mapa */
+.mapa-container {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-bottom: 75%; /* Proporción del mapa */
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.mapa {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+}
+
+@media (max-width: 750px) {
+    .mapa-container {
+        padding-bottom: 100%; /* Más alto en móviles */
+    }
+}
+
+.carrito-container {
+    position: relative;
+    display: inline-block;
+}
+
+#contador-carrito {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background-color: #06dc17;
+    color: white;
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 50%;
+    display: none;
+    min-width: 18px;
+    height: 18px;
+    line-height: 18px;
+    text-align: center;
+    font-weight: bold;
+}
+
